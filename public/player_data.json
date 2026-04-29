@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Sam",
+    "initial_rating": 1000
+  },
+  {
+    "name": "Gio",
+    "initial_rating": 1000
+  },
+  {
+    "name": "Will",
+    "initial_rating": 1000
+  },
+  {
+    "name": "Joe",
+    "initial_rating": 1000
+  },
+  {
+    "name": "Cezary",
+    "initial_rating": 1000
+  }
+]
